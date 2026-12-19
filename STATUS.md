@@ -5,7 +5,7 @@ This is an incomplete development snapshot, not a production release.
 ## Verification performed
 
 - A direct Wikimedia Commons Action API request returned actual audio metadata; a previous request returned a transient `cirrussearch-too-busy-error`. This did not exercise the Android app.
-- A scratch-disk Gradle attempt completed `:app:kspDebugKotlin`, `:app:compileDebugKotlin`, `:app:compileDebugJavaWithJavac`, and `:app:hiltJavaCompileDebug`. The build was stopped after it stalled in subsequent packaging on the constrained development machine. Therefore **no debug APK was produced** and the unit tests did not run.
-- No emulator or device installation, playback, downloading, background controls, persistence, accessibility, performance, security, or offline tests were performed. The GitHub Actions workflow has not been run.
+- GitHub Actions successfully ran `testDebugUnitTest` and `assembleDebug` for the source commit used by the `v0.1.0-dev` prerelease. The debug APK was uploaded to that release and as a workflow artifact.
+- No emulator or device installation, playback, downloading, background controls, persistence, accessibility, performance, security, or offline tests were performed. Building and unit testing do not establish that the app functions correctly on a device.
 
-See README for implemented paths and major omissions. No GitHub repository, release credentials, signing key or GitHub Actions run were provided in this environment.
+See README for implemented paths and major omissions. The release is a debug-signed development artifact, not a production-signed release.

@@ -35,7 +35,7 @@ Downloads are permitted only when a supported public-domain or CC BY/CC BY-SA/CC
 
 ## Automation
 
-`.github/workflows/android.yml` runs unit tests and `assembleDebug`, then uploads the APK to the workflow run. A successful manually dispatched run creates a development prerelease with the debug APK; the workflow must still be verified on a GitHub runner. The Gradle wrapper distribution is checksum-pinned.
+`.github/workflows/android.yml` runs unit tests and `assembleDebug`, then uploads the APK to the workflow run. A successful manually dispatched run creates a development prerelease with the debug APK; the `v0.1.0-dev` workflow run completed successfully on a GitHub runner. The Gradle wrapper distribution is checksum-pinned.
 
 ## Version choices
 
